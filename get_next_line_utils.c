@@ -12,10 +12,7 @@
 
 #include <stdlib.h>
 #include <string.h>
-#include <stdio.h>
-#include <unistd.h>
 #include <limits.h>
-#include <unistd.h>
 #include "get_next_line.h"
 
 int	ft_strlen(const char *str)
